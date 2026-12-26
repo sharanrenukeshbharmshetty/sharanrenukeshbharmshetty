@@ -20,9 +20,6 @@ Hi, I'm Sharan 👋<br>🎓 Computer Science student and aspiring Software Engin
 # 📊 GitHub Stats:
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sharanrenukeshbharmshetty&theme=tokyonight) ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sharanrenukeshbharmshetty&theme=tokyonight)<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
 ---
 [![](https://komarev.com/ghpvc/?username=sharanrenukeshbharmshetty&icon=0&color=0)](https://visitcount.itsvg.in)
 
