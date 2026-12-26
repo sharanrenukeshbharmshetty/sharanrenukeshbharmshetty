@@ -18,9 +18,7 @@ Hi, I'm Sharan 👋<br>🎓 Computer Science student and aspiring Software Engin
 - **[CyberTruck CAN-IDS](https://github.com/sharanrenukeshbharmshetty/Can_intrusion_Detection)** — Real-time CAN bus intrusion detection simulator with interactive 3D Three.js visualization.
 
 # 📊 GitHub Stats:
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sharanrenukeshbharmshetty&theme=tokyonight)<br/>
 ![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sharanrenukeshbharmshetty&theme=tokyonight) ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sharanrenukeshbharmshetty&theme=tokyonight)<br/>
-![](https://streak-stats.demolab.com/?user=sharanrenukeshbharmshetty&theme=dark&hide_border=false)<br/>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
