@@ -1,0 +1,18 @@
+name: Validate Profile README
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate README
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate README structure and links
+        run: python3 -c "from pathlib import Path; r = Path('README.md').read_text(encoding='utf-8'); assert r.strip(), 'README.md is empty'; assert 'linkedin.com/in/www.' not in r, 'Duplicate LinkedIn URL found'; assert 'github-readme-stats.shion.dev' not in r, 'Broken stats host found'; print('Profile README validation passed.')"
