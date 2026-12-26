@@ -1,51 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 76" width="100%" role="img" aria-label="SHARAN R.B">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" role="img" aria-label="SHARAN R.B">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="50%" stop-color="#131c2e" />
-      <stop offset="100%" stop-color="#0d1117" />
+    <filter id="ledGlow" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2.2" result="blur" />
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.1
+                0 0 0 0 1
+                0 0 0 0 0.4
+                0 0 0 0.65 0" result="greenGlow" />
+      <feMerge>
+        <feMergeNode in="greenGlow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <linearGradient id="maskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="6%" stop-color="#ffffff" />
+      <stop offset="94%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#000000" />
     </linearGradient>
-    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.7" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#1e3a8a" stop-opacity="0.7" />
-    </linearGradient>
-    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#e0f2fe" />
-      <stop offset="50%" stop-color="#38bdf8" />
-      <stop offset="100%" stop-color="#93c5fd" />
-    </linearGradient>
-    <linearGradient id="fadeLeft" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="1" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="fadeRight" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="0" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="1" />
-    </linearGradient>
-    <clipPath id="trackClip">
-      <rect x="12" y="6" width="876" height="64" rx="8" />
-    </clipPath>
+
+    <mask id="edgeMask">
+      <rect x="0" y="0" width="900" height="72" fill="url(#maskGrad)" />
+    </mask>
+
+    <!-- 7-Segment / Segmented LED Glyphs (32x54 cell) -->
+    <!-- Segment coordinates:
+         a (top):         4,2.5 6.5,0 25.5,0 28,2.5 25.5,5 6.5,5
+         g (middle):      4,27 6.5,24.5 25.5,24.5 28,27 25.5,29.5 6.5,29.5
+         d (bottom):      4,51.5 6.5,49 25.5,49 28,51.5 25.5,54 6.5,54
+         f (top-left):    2.5,3.5 5,6 5,23.5 2.5,26 0,23.5 0,6
+         b (top-right):   29.5,3.5 32,6 32,23.5 29.5,26 27,23.5 27,6
+         e (bot-left):    2.5,28 5,30.5 5,48 2.5,50.5 0,48 0,30.5
+         c (bot-right):   29.5,28 32,30.5 32,48 29.5,50.5 27,48 27,30.5
+    -->
+    <g id="glyph-S" fill="#39ff14">
+      <polygon points="4,2.5 6.5,0 25.5,0 28,2.5 25.5,5 6.5,5" />
+      <polygon points="2.5,3.5 5,6 5,23.5 2.5,26 0,23.5 0,6" />
+      <polygon points="4,27 6.5,24.5 25.5,24.5 28,27 25.5,29.5 6.5,29.5" />
+      <polygon points="29.5,28 32,30.5 32,48 29.5,50.5 27,48 27,30.5" />
+      <polygon points="4,51.5 6.5,49 25.5,49 28,51.5 25.5,54 6.5,54" />
+    </g>
+
+    <g id="glyph-H" fill="#39ff14">
+      <polygon points="2.5,3.5 5,6 5,23.5 2.5,26 0,23.5 0,6" />
+      <polygon points="29.5,3.5 32,6 32,23.5 29.5,26 27,23.5 27,6" />
+      <polygon points="4,27 6.5,24.5 25.5,24.5 28,27 25.5,29.5 6.5,29.5" />
+      <polygon points="2.5,28 5,30.5 5,48 2.5,50.5 0,48 0,30.5" />
+      <polygon points="29.5,28 32,30.5 32,48 29.5,50.5 27,48 27,30.5" />
+    </g>
+
+    <g id="glyph-A" fill="#39ff14">
+      <polygon points="4,2.5 6.5,0 25.5,0 28,2.5 25.5,5 6.5,5" />
+      <polygon points="2.5,3.5 5,6 5,23.5 2.5,26 0,23.5 0,6" />
+      <polygon points="29.5,3.5 32,6 32,23.5 29.5,26 27,23.5 27,6" />
+      <polygon points="4,27 6.5,24.5 25.5,24.5 28,27 25.5,29.5 6.5,29.5" />
+      <polygon points="2.5,28 5,30.5 5,48 2.5,50.5 0,48 0,30.5" />
+      <polygon points="29.5,28 32,30.5 32,48 29.5,50.5 27,48 27,30.5" />
+    </g>
+
+    <g id="glyph-R" fill="#39ff14">
+      <polygon points="4,2.5 6.5,0 25.5,0 28,2.5 25.5,5 6.5,5" />
+      <polygon points="2.5,3.5 5,6 5,23.5 2.5,26 0,23.5 0,6" />
+      <polygon points="29.5,3.5 32,6 32,23.5 29.5,26 27,23.5 27,6" />
+      <polygon points="4,27 6.5,24.5 25.5,24.5 28,27 25.5,29.5 6.5,29.5" />
+      <polygon points="2.5,28 5,30.5 5,48 2.5,50.5 0,48 0,30.5" />
+      <polygon points="10.5,30.5 16,30.5 30,52 24.5,52" />
+    </g>
+
+    <g id="glyph-N" fill="#39ff14">
+      <polygon points="2.5,3.5 5,6 5,23.5 2.5,26 0,23.5 0,6" />
+      <polygon points="2.5,28 5,30.5 5,48 2.5,50.5 0,48 0,30.5" />
+      <polygon points="6.5,6 10.5,6 25.5,48 21.5,48" />
+      <polygon points="29.5,3.5 32,6 32,23.5 29.5,26 27,23.5 27,6" />
+      <polygon points="29.5,28 32,30.5 32,48 29.5,50.5 27,48 27,30.5" />
+    </g>
+
+    <g id="glyph-DOT" fill="#39ff14">
+      <polygon points="1,51 3.5,48.5 6.5,48.5 9,51 6.5,53.5 3.5,53.5" />
+    </g>
+
+    <g id="glyph-B" fill="#39ff14">
+      <polygon points="0,0 5,0 5,25.5 2.5,26.5 0,24.5" />
+      <polygon points="0,29.5 2.5,27.5 5,28.5 5,54 0,54" />
+      <polygon points="6,0 22,0 24.5,2.5 22,5 6,5" />
+      <polygon points="24.5,3.5 27,6 27,23.5 24.5,26 22,23.5 22,6" />
+      <polygon points="6,24.5 22,24.5 24.5,27 22,29.5 6,29.5" />
+      <polygon points="29.5,28 32,30.5 32,48 29.5,50.5 27,48 27,30.5" />
+      <polygon points="6,49 25.5,49 28,51.5 25.5,54 6,54" />
+    </g>
+
+    <g id="phrase">
+      <!-- SHARAN (x=0..242) -->
+      <use href="#glyph-S" x="0" y="9" />
+      <use href="#glyph-H" x="42" y="9" />
+      <use href="#glyph-A" x="84" y="9" />
+      <use href="#glyph-R" x="126" y="9" />
+      <use href="#glyph-A" x="168" y="9" />
+      <use href="#glyph-N" x="210" y="9" />
+      <!-- R.B (x=268..354) -->
+      <use href="#glyph-R" x="268" y="9" />
+      <use href="#glyph-DOT" x="306" y="9" />
+      <use href="#glyph-B" x="322" y="9" />
+    </g>
   </defs>
 
-  <rect x="1.5" y="1.5" width="897" height="73" rx="12" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5" />
-
-  <g clip-path="url(#trackClip)">
+  <g mask="url(#edgeMask)" filter="url(#ledGlow)">
     <g>
-      <text x="200" y="48" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="5">SHARAN R.B</text>
-      <text x="425" y="46" text-anchor="middle" fill="#38bdf8" font-family="'Segoe UI', Arial, sans-serif" font-size="18" opacity="0.85">✦</text>
-      <text x="650" y="48" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="5">SHARAN R.B</text>
-      <text x="875" y="46" text-anchor="middle" fill="#38bdf8" font-family="'Segoe UI', Arial, sans-serif" font-size="18" opacity="0.85">✦</text>
-
-      <text x="1100" y="48" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="5">SHARAN R.B</text>
-      <text x="1325" y="46" text-anchor="middle" fill="#38bdf8" font-family="'Segoe UI', Arial, sans-serif" font-size="18" opacity="0.85">✦</text>
-      <text x="1550" y="48" text-anchor="middle" fill="url(#textGrad)" font-family="'Segoe UI', system-ui, -apple-system, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="5">SHARAN R.B</text>
-      <text x="1775" y="46" text-anchor="middle" fill="#38bdf8" font-family="'Segoe UI', Arial, sans-serif" font-size="18" opacity="0.85">✦</text>
-
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="14s" repeatCount="indefinite" />
+      <use href="#phrase" x="48" y="0" />
+      <use href="#phrase" x="498" y="0" />
+      <use href="#phrase" x="948" y="0" />
+      <use href="#phrase" x="1398" y="0" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="12s" repeatCount="indefinite" />
     </g>
   </g>
-
-  <rect x="12" y="6" width="56" height="64" rx="8" fill="url(#fadeLeft)" />
-  <rect x="832" y="6" width="56" height="64" rx="8" fill="url(#fadeRight)" />
 </svg>
