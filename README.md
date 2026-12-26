@@ -1,4 +1,4 @@
-![SHARAN R.B](assets/marquee-sharan-pixel.svg)
+![SHARAN R.B](assets/marquee-sharan-loop.svg)
 
 Hi, I'm Sharan 👋<br>🎓 Computer Science student and aspiring Software Engineer.<br><br>💻 Interested in Python, Java, Backend Development, and AI/ML.<br>🚀 Currently exploring DevOps, Docker, Linux, and Cloud technologies.<br>🧠 Passionate about problem-solving, learning new technologies, and building practical solutions.<br><br>📚 Always learning. Always improving. Always building.<br><br>⚡It's the storm that tests the strongest sailor.
 

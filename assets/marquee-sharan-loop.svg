@@ -20,7 +20,12 @@
       <text xml:space="preserve" x="0" y="29.50" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6"> ██   ██░ ██░  ██░ ██░  ██░ ██░  ██  ██░  ██░ ██░  ██░       ██░  ██  ██  ██░  ██░  </text>
       <text xml:space="preserve" x="0" y="33.40" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">  █████░░ ██░  ██░ ██░  ██░ ██░  ██░ ██░  ██░ ██░  ██░       ██░  ██░ ██░ ██████░░  </text>
       <text xml:space="preserve" x="0" y="37.30" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">   ░░░░░   ░░   ░░  ░░   ░░  ░░   ░░  ░░   ░░  ░░   ░░        ░░   ░░  ░░  ░░░░░░   </text>
-      <animateTransform attributeName="transform" type="translate" from="905 0" to="-195 0" dur="10s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate"
+        values="905 0; 355 0; 355 0; -195 0"
+        keyTimes="0; 0.1667; 0.8333; 1"
+        calcMode="spline"
+        keySplines="0.22 1 0.36 1; 0 0 1 1; 0.55 0 1 0.45"
+        dur="15s" repeatCount="indefinite" />
     </g>
   </g>
 </svg>
