@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 44" width="100%" role="img" aria-label="SHARAN R.B">
+  <defs>
+    <linearGradient id="maskGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#000000" />
+      <stop offset="6%" stop-color="#ffffff" />
+      <stop offset="94%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    <mask id="edgeMask">
+      <rect x="0" y="0" width="900" height="44" fill="url(#maskGrad)" />
+    </mask>
+  </defs>
+  <g mask="url(#edgeMask)">
+    <g>
+      <text xml:space="preserve" x="0" y="10.00" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">  █████   ██   ██    ███    ██████     ███    ██   ██        ██████       ██████    </text>
+      <text xml:space="preserve" x="0" y="13.90" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6"> ██░░░██  ██░  ██░  ██░██   ██░░░██   ██░██   ███  ██░       ██░░░██      ██░░░██   </text>
+      <text xml:space="preserve" x="0" y="17.80" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6"> ██░   ░░ ██░  ██░ ██░░ ██  ██░  ██░ ██░░ ██  ████ ██░       ██░  ██░     ██░  ██░  </text>
+      <text xml:space="preserve" x="0" y="21.70" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">  █████   ███████░ ███████░ ██████░░ ███████░ ██░████░       ██████░░     ██████░░  </text>
+      <text xml:space="preserve" x="0" y="25.60" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">   ░░░██  ██░░░██░ ██░░░██░ ██░░██░  ██░░░██░ ██░ ███░       ██░░██░      ██░░░██   </text>
+      <text xml:space="preserve" x="0" y="29.50" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6"> ██   ██░ ██░  ██░ ██░  ██░ ██░  ██  ██░  ██░ ██░  ██░       ██░  ██  ██  ██░  ██░  </text>
+      <text xml:space="preserve" x="0" y="33.40" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">  █████░░ ██░  ██░ ██░  ██░ ██░  ██░ ██░  ██░ ██░  ██░       ██░  ██░ ██░ ██████░░  </text>
+      <text xml:space="preserve" x="0" y="37.30" fill="#22c55e" font-family="'Cascadia Mono', 'Consolas', 'Courier New', monospace" font-size="3.6">   ░░░░░   ░░   ░░  ░░   ░░  ░░   ░░  ░░   ░░  ░░   ░░        ░░   ░░  ░░  ░░░░░░   </text>
+      <animateTransform attributeName="transform" type="translate" from="905 0" to="-195 0" dur="10s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>
